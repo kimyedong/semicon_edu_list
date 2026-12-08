@@ -1,0 +1,59 @@
+name: 매일 갱신 및 배포
+
+on:
+  schedule:
+    - cron: "0 9 * * *"   # 매일 18:00 (한국 시간)
+  workflow_dispatch:       # Actions 탭에서 직접 실행
+  push:
+    branches: [main]
+    paths: ["site/**", "crawler/**", ".github/workflows/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 패키지 설치
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: 공고 수집
+        env:
+          TZ: Asia/Seoul
+        run: python crawler/main.py
+
+      - name: 바뀐 데이터 저장
+        run: |
+          if ! git diff --quiet site/data.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add site/data.json
+            git commit -m "공고 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
