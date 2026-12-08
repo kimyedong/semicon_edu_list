@@ -2,6 +2,7 @@
 
     python crawler/main.py            # 갱신 후 저장
     python crawler/main.py --dry-run  # 저장하지 않고 결과만 출력
+    python crawler/main.py --only spta  # 일부 기관만 (spta,ksti,kpca,isrc)
 """
 from __future__ import annotations
 
@@ -9,7 +10,7 @@ import difflib
 import json
 import sys
 import traceback
-from datetime import timedelta
+from datetime import datetime, timedelta
 from pathlib import Path
 
 from common import Blocked, norm_title, now_kst, today_kst
@@ -99,8 +100,22 @@ def set_source(data: dict, name: str, state: str, note: str) -> None:
             return
 
 
-def run(dry: bool = False) -> int:
+def fingerprint(data: dict) -> str:
+    """확인 시각만 바뀐 경우는 '변경 없음'으로 보기 위한 비교용 값."""
+    progs = []
+    for p in data.get("programs", []):
+        q = dict(p)
+        if isinstance(q.get("seats"), dict):
+            q["seats"] = {k: v for k, v in q["seats"].items() if k != "checkedAt"}
+        progs.append(q)
+    srcs = [(s.get("name"), s.get("state")) for s in data.get("sources", [])]
+    return json.dumps([progs, srcs], sort_keys=True, ensure_ascii=False)
+
+
+def run(dry: bool = False, only: list[str] | None = None) -> int:
     data = json.loads(DATA.read_text(encoding="utf-8"))
+    before = fingerprint(data)
+    last_saved = data.get("meta", {}).get("updated", "")
     programs: list[dict] = data["programs"]
     now = now_kst()
     stamp = now.isoformat()
@@ -115,6 +130,8 @@ def run(dry: bool = False) -> int:
         "kpca": sources.collect_kpca,
         "isrc": sources.collect_isrc,
     }
+    if only:
+        jobs = {k: v for k, v in jobs.items() if k in only}
     for key, job in jobs.items():
         name = SOURCE_NAMES[key]
         try:
@@ -153,7 +170,12 @@ def run(dry: bool = False) -> int:
 
     data["programs"] = close_and_prune(programs, today)
     data["meta"]["updated"] = stamp
-    data["meta"]["schedule"] = "매일 오후 6시 자동 확인"
+    data["meta"]["schedule"] = "SPTA 잔여 인원은 9~23시 15분마다, 전체 공고는 매일 오전 9시·오후 6시에 확인"
+
+    stale = (now - datetime.fromisoformat(last_saved)).total_seconds() > 3 * 3600 if last_saved else True
+    if fingerprint(data) == before and not stale and not dry:
+        print("변경 없음: 저장하지 않음 (확인 시각은 3시간마다만 갱신)")
+        return 0 if ok_count else 1
 
     if dry:
         print(json.dumps(data["programs"][-5:], ensure_ascii=False, indent=1))
@@ -164,4 +186,7 @@ def run(dry: bool = False) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(run(dry="--dry-run" in sys.argv))
+    only = None
+    if "--only" in sys.argv:
+        only = sys.argv[sys.argv.index("--only") + 1].split(",")
+    sys.exit(run(dry="--dry-run" in sys.argv, only=only))

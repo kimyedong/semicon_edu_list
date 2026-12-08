@@ -1,9 +1,10 @@
-name: 매일 갱신 및 배포
+name: 공고 갱신 및 배포
 
 on:
   schedule:
-    - cron: "0 9 * * *"   # 매일 18:00 (한국 시간)
-  workflow_dispatch:       # Actions 탭에서 직접 실행
+    - cron: "*/15 0-13 * * *"  # 09:00~22:45 (한국 시간) 15분마다: SPTA 잔여 인원만
+    - cron: "0 0,9 * * *"      # 09:00, 18:00 (한국 시간): 전체 기관
+  workflow_dispatch:           # Actions 탭에서 직접 실행 (전체)
   push:
     branches: [main]
     paths: ["site/**", "crawler/**", ".github/workflows/**"]
@@ -39,21 +40,36 @@ jobs:
       - name: 공고 수집
         env:
           TZ: Asia/Seoul
-        run: python crawler/main.py
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [ "$SCHEDULE" = "*/15 0-13 * * *" ]; then
+            python crawler/main.py --only spta
+          else
+            python crawler/main.py
+          fi
 
       - name: 바뀐 데이터 저장
+        id: save
         run: |
-          if ! git diff --quiet site/data.json; then
+          if git diff --quiet site/data.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add site/data.json
             git commit -m "공고 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+            git pull --rebase -q || true
             git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      # 데이터가 바뀌었거나, 코드가 바뀌었거나, 직접 실행했을 때만 배포
+      - if: steps.save.outputs.changed == 'true' || github.event_name != 'schedule'
+        uses: actions/configure-pages@v5
+      - if: steps.save.outputs.changed == 'true' || github.event_name != 'schedule'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: site
-      - id: deploy
+      - if: steps.save.outputs.changed == 'true' || github.event_name != 'schedule'
+        id: deploy
         uses: actions/deploy-pages@v4

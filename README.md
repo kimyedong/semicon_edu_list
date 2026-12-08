@@ -1,7 +1,7 @@
 # 반도체 공정교육 리스트
 
 SPTA, 서울대 ISRC, 한국반도체교육원, KPCA의 반도체 공정 실습·이론교육·세미나 공고를 모아 마감일 순으로 보여 주는 사이트입니다.
-매일 오후 6시(한국 시간)에 GitHub Actions가 파이썬 크롤러를 돌려 `site/data.json`을 갱신하고 GitHub Pages로 배포합니다.
+GitHub Actions가 SPTA 잔여 인원은 9~23시에 15분마다, 전체 공고는 매일 오전 9시·오후 6시에 확인해 `site/data.json`을 갱신하고, 바뀐 내용이 있을 때만 GitHub Pages로 배포합니다.
 
 ## 구조
 
