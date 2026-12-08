@@ -336,7 +336,7 @@ button.cell:hover { background: var(--sub); }
 
   // ---- 한 번만 그리는 부분
   (function () {
-    $('stamp').textContent = stampOf(DATA.meta.updated, true) + ' 업데이트';
+    $('stamp').textContent = stampOf(DATA.meta.updated, true) + ' 확인';
     if (DATA.meta.seatsCheckedAt) $('seat-note').textContent = '잔여 인원 ' + stampOf(DATA.meta.seatsCheckedAt) + ' 확인';
 
     $('cats').innerHTML = CATS.map(function (c) {

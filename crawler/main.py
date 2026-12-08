@@ -7,6 +7,7 @@
 from __future__ import annotations
 
 import difflib
+import os
 import json
 import sys
 import traceback
@@ -172,10 +173,14 @@ def run(dry: bool = False, only: list[str] | None = None) -> int:
     data["meta"]["updated"] = stamp
     data["meta"]["schedule"] = "SPTA 잔여 인원은 9~23시 15분마다, 전체 공고는 매일 오전 9시·오후 6시에 확인"
 
-    stale = (now - datetime.fromisoformat(last_saved)).total_seconds() > 3 * 3600 if last_saved else True
-    if fingerprint(data) == before and not stale and not dry:
-        print("변경 없음: 저장하지 않음 (확인 시각은 3시간마다만 갱신)")
-        return 0 if ok_count else 1
+    # 내용이 바뀌었을 때만 저장소에 기록(커밋)하고, 확인 시각은 매번 사이트에 반영한다.
+    stale = (now - datetime.fromisoformat(last_saved)).total_seconds() > 6 * 3600 if last_saved else True
+    changed = fingerprint(data) != before or stale
+    print("내용 변경 있음" if fingerprint(data) != before else "내용 변경 없음 (확인 시각만 갱신)")
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a", encoding="utf-8") as f:
+            f.write(f"changed={'true' if changed else 'false'}\n")
 
     if dry:
         print(json.dumps(data["programs"][-5:], ensure_ascii=False, indent=1))
