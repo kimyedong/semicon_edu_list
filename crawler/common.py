@@ -10,7 +10,7 @@ from urllib.robotparser import RobotFileParser
 import requests
 
 KST = timezone(timedelta(hours=9))
-USER_AGENT = "semi-edu-list-bot/1.0 (+https://github.com; 하루 한 번 공고 목록만 확인)"
+USER_AGENT = "semi-edu-list-bot/1.0 (+https://github.com/kimyedong/semicon_edu_list; once a day)"
 TIMEOUT = 30
 DELAY = 1.0  # 같은 사이트에 연달아 요청할 때 쉬는 시간(초)
 
