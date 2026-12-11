@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated": "2026-12-11T15:57:12+09:00",
+  "updated": "2026-12-11T19:33:14+09:00",
   "schedule": "SPTA 잔여 인원은 9~23시 15분마다, 전체 공고는 매일 오전 9시·오후 6시에 확인",
-  "seatsCheckedAt": "2026-12-11T15:57:12+09:00"
+  "seatsCheckedAt": "2026-12-11T19:33:14+09:00"
  },
  "criteria": {
   "region": "서울 · 경기 · 인천",
@@ -87,7 +87,7 @@
     "capacity": 21,
     "left": 4,
     "full": false,
-    "checkedAt": "2026-12-11T15:57:12+09:00"
+    "checkedAt": "2026-12-11T19:33:14+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-11-09"
@@ -112,7 +112,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2026-12-11T15:57:12+09:00"
+    "checkedAt": "2026-12-11T19:33:14+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-11-17"
@@ -137,7 +137,7 @@
     "capacity": 21,
     "left": 6,
     "full": false,
-    "checkedAt": "2026-12-11T15:57:12+09:00"
+    "checkedAt": "2026-12-11T19:33:14+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-11-09"
@@ -162,7 +162,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2026-12-11T15:57:12+09:00"
+    "checkedAt": "2026-12-11T19:33:14+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-11-09"
@@ -187,7 +187,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2026-12-11T15:57:12+09:00"
+    "checkedAt": "2026-12-11T19:33:14+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-11-09"
@@ -212,7 +212,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2026-12-11T15:57:12+09:00"
+    "checkedAt": "2026-12-11T19:33:14+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-12-01"
@@ -237,7 +237,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2026-12-11T15:57:12+09:00"
+    "checkedAt": "2026-12-11T19:33:14+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-12-01"
@@ -262,7 +262,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2026-12-11T15:57:12+09:00"
+    "checkedAt": "2026-12-11T19:33:14+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-12-01"
@@ -287,7 +287,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2026-12-11T15:57:12+09:00"
+    "checkedAt": "2026-12-11T19:33:14+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-12-01"
@@ -312,7 +312,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2026-12-11T15:57:12+09:00"
+    "checkedAt": "2026-12-11T19:33:14+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-12-01"
@@ -337,7 +337,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2026-12-11T15:57:12+09:00"
+    "checkedAt": "2026-12-11T19:33:14+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-12-01"
@@ -357,7 +357,7 @@
    "eligibility": "ok",
    "eligibilityNote": "반도체 관련 학과 3학년 이상 대학(원)생 40명 모집 · 재학생·휴학생·수료생·졸업유예자 등 가능 · 중급 과정(<반도체 MOSFET 기술의 이해> 선수강 또는 소자 기초지식 보유자 권장)",
    "cost": "무료 (교육부 지원)",
-   "status": "open",
+   "status": "closed",
    "url": "https://isrc.snu.ac.kr/edu/school/event/list",
    "note": "선발일정 12/11(금) 13:00 이후 개별 이메일 통보",
    "seats": null,
@@ -840,6 +840,27 @@
    "note": "",
    "seats": null,
    "posted": "2026-12-09"
+  },
+  {
+   "id": "isrc-2951",
+   "title": "2026 K-ISRC 연합교육 (단기강좌) - (서울대) 반도체 Device Physics의 이해(기본)",
+   "org": "서울대 ISRC",
+   "category": "이론교육",
+   "start": "2027-01-06",
+   "end": "2027-01-12",
+   "deadline": "2026-12-18",
+   "applyStart": "2026-12-14",
+   "applyEndTime": "12:00",
+   "location": "서울 관악 (서울대 반도체공동연구소)",
+   "regionPass": true,
+   "eligibility": "check",
+   "eligibilityNote": "대상은 ISRC 교육 홈페이지 공지사항에서 확인",
+   "cost": null,
+   "status": "open",
+   "url": "https://isrc.snu.ac.kr/edu/school/event/list",
+   "note": "",
+   "seats": null,
+   "posted": "2026-12-11"
   }
  ],
  "sources": [
@@ -847,25 +868,25 @@
    "name": "SPTA",
    "url": "https://www.sptakorea.com/spta-book",
    "state": "ok",
-   "note": "자동 수집 (12/11 15:57) · 11건 확인 · 새 공고 0건 · 변경 11건"
+   "note": "자동 수집 (12/11 19:33) · 11건 확인 · 새 공고 0건 · 변경 11건"
   },
   {
    "name": "한국반도체교육원",
    "url": "https://ksti.co.kr/reqclass",
    "state": "ok",
-   "note": "자동 수집 (12/11 10:06) · 2건 확인 · 새 공고 2건 · 변경 0건"
+   "note": "자동 수집 (12/11 19:33) · 2건 확인 · 새 공고 2건 · 변경 0건"
   },
   {
    "name": "KPCA 교육·세미나",
    "url": "https://www.kpca.or.kr/seminar/cont1",
-   "state": "check",
-   "note": "자동 수집 실패 (12/11 10:06): ConnectTimeout"
+   "state": "ok",
+   "note": "자동 수집 (12/11 19:33) · 6건 확인 · 새 공고 4건 · 변경 0건"
   },
   {
    "name": "서울대 ISRC",
    "url": "https://isrc.snu.ac.kr/edu/school/event/list",
    "state": "ok",
-   "note": "자동 수집 (12/11 10:06) · 5건 확인 · 새 공고 0건 · 변경 0건"
+   "note": "자동 수집 (12/11 19:33) · 6건 확인 · 새 공고 1건 · 변경 1건"
   },
   {
    "name": "한국반도체아카데미 오프라인 교육",
