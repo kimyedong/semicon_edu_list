@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated": "2026-12-18T18:37:35+09:00",
+  "updated": "2026-12-19T09:48:55+09:00",
   "schedule": "SPTA 잔여 인원은 9~23시 15분마다, 전체 공고는 매일 오전 9시·오후 6시에 확인",
-  "seatsCheckedAt": "2026-12-18T18:37:35+09:00"
+  "seatsCheckedAt": "2026-12-19T09:48:55+09:00"
  },
  "criteria": {
   "region": "서울 · 경기 · 인천",
@@ -162,7 +162,7 @@
     "capacity": 21,
     "left": 2,
     "full": false,
-    "checkedAt": "2026-12-18T18:37:35+09:00"
+    "checkedAt": "2026-12-19T09:48:55+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-11-09"
@@ -187,7 +187,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2026-12-18T18:37:35+09:00"
+    "checkedAt": "2026-12-19T09:48:55+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-11-09"
@@ -212,7 +212,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2026-12-18T18:37:35+09:00"
+    "checkedAt": "2026-12-19T09:48:55+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-12-01"
@@ -237,7 +237,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2026-12-18T18:37:35+09:00"
+    "checkedAt": "2026-12-19T09:48:55+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-12-01"
@@ -262,7 +262,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2026-12-18T18:37:35+09:00"
+    "checkedAt": "2026-12-19T09:48:55+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-12-01"
@@ -287,7 +287,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2026-12-18T18:37:35+09:00"
+    "checkedAt": "2026-12-19T09:48:55+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-12-01"
@@ -312,7 +312,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2026-12-18T18:37:35+09:00"
+    "checkedAt": "2026-12-19T09:48:55+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-12-01"
@@ -337,7 +337,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2026-12-18T18:37:35+09:00"
+    "checkedAt": "2026-12-19T09:48:55+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-12-01"
@@ -627,28 +627,6 @@
    "posted": "2026-12-08"
   },
   {
-   "id": "ksti-392",
-   "title": "[중급] XR기반 반도체 공정 이해",
-   "org": "한국반도체교육원",
-   "category": "이론교육",
-   "start": "2026-08-20",
-   "end": "2026-08-20",
-   "deadline": "2026-08-20",
-   "applyStart": "2026-06-23",
-   "applyEndTime": "12:00",
-   "location": "강원 원주 (한국반도체교육원 강의실(207호))",
-   "regionPass": true,
-   "eligibility": "ok",
-   "eligibilityNote": "3학년 대상 지원 가능 (사용자 확인)",
-   "cost": "무료",
-   "status": "closed",
-   "url": "https://ksti.co.kr/bbs/board.php?bo_table=reqclass&mode=view&rm_ix=392",
-   "capacityNote": "정원 10명",
-   "note": "",
-   "seats": null,
-   "posted": "2026-12-08"
-  },
-  {
    "id": "ksti-387",
    "title": "[초급] FE-SEM을 활용한 반도체 소재 표면분석",
    "org": "한국반도체교육원",
@@ -888,7 +866,7 @@
    "name": "SPTA",
    "url": "https://www.sptakorea.com/spta-book",
    "state": "ok",
-   "note": "자동 수집 (12/18 18:37) · 8건 확인 · 새 공고 0건 · 변경 8건"
+   "note": "자동 수집 (12/19 09:48) · 8건 확인 · 새 공고 0건 · 변경 8건"
   },
   {
    "name": "한국반도체교육원",
