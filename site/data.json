@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T09:33:06+09:00",
+  "updated": "2026-12-23T18:40:56+09:00",
   "schedule": "SPTA 잔여 인원은 9~23시 15분마다, 전체 공고는 매일 오전 9시·오후 6시에 확인",
   "seatsCheckedAt": "2026-12-23T09:33:06+09:00"
  },
@@ -880,32 +880,228 @@
    "note": "",
    "seats": null,
    "posted": "2026-12-22"
+  },
+  {
+   "id": "spta-2027-02-04",
+   "title": "통계분석 기반 포토 공정 최적화 실습",
+   "org": "SPTA",
+   "category": "실습",
+   "start": "2027-02-04",
+   "end": "2027-02-05",
+   "deadline": null,
+   "location": "경기 수원 (광교)",
+   "regionPass": true,
+   "eligibility": "ok",
+   "eligibilityNote": "재학생·구직자 요금이 따로 있음 (학년·졸업예정 제한 문구 없음)",
+   "cost": "재학생·구직자 55만원 · 재직자 100만원",
+   "status": "open",
+   "url": "https://www.sptakorea.com/service-page/통계분석-기반-포토-공정-최적화-실습-2-4-2-5",
+   "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
+   "seats": {
+    "capacity": 21,
+    "left": 21,
+    "full": false,
+    "checkedAt": "2026-12-23T18:40:56+09:00"
+   },
+   "note": "",
+   "posted": "2026-12-23"
+  },
+  {
+   "id": "spta-2027-02-15",
+   "title": "통계분석 기반 포토 공정 최적화 실습",
+   "org": "SPTA",
+   "category": "실습",
+   "start": "2027-02-15",
+   "end": "2027-02-16",
+   "deadline": null,
+   "location": "경기 수원 (광교)",
+   "regionPass": true,
+   "eligibility": "ok",
+   "eligibilityNote": "재학생·구직자 요금이 따로 있음 (학년·졸업예정 제한 문구 없음)",
+   "cost": "재학생·구직자 55만원 · 재직자 100만원",
+   "status": "open",
+   "url": "https://www.sptakorea.com/service-page/통계분석-기반-포토-공정-최적화-실습-2-15-2-16",
+   "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
+   "seats": {
+    "capacity": 21,
+    "left": 21,
+    "full": false,
+    "checkedAt": "2026-12-23T18:40:56+09:00"
+   },
+   "note": "",
+   "posted": "2026-12-23"
+  },
+  {
+   "id": "spta-2027-02-20",
+   "title": "패터닝 공정 실습",
+   "org": "SPTA",
+   "category": "실습",
+   "start": "2027-02-20",
+   "end": "2027-02-21",
+   "deadline": null,
+   "location": "경기 수원 (광교)",
+   "regionPass": true,
+   "eligibility": "ok",
+   "eligibilityNote": "재학생·구직자 요금이 따로 있음 (학년·졸업예정 제한 문구 없음)",
+   "cost": "재학생·구직자 50만원 · 재직자 90만원",
+   "status": "open",
+   "url": "https://www.sptakorea.com/service-page/패터닝-공정-실습-2-20-2-21",
+   "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
+   "seats": {
+    "capacity": 21,
+    "left": 21,
+    "full": false,
+    "checkedAt": "2026-12-23T18:40:56+09:00"
+   },
+   "note": "",
+   "posted": "2026-12-23"
+  },
+  {
+   "id": "spta-2027-02-01",
+   "title": "구조 형성 공정 실습",
+   "org": "SPTA",
+   "category": "실습",
+   "start": "2027-02-01",
+   "end": "2027-02-03",
+   "deadline": null,
+   "location": "경기 수원 (광교)",
+   "regionPass": true,
+   "eligibility": "ok",
+   "eligibilityNote": "재학생·구직자 요금이 따로 있음 (학년·졸업예정 제한 문구 없음)",
+   "cost": "재학생·구직자 70만원 · 재직자 130만원",
+   "status": "open",
+   "url": "https://www.sptakorea.com/service-page/구조-형성-공정-실습-2-1-2-3",
+   "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
+   "seats": {
+    "capacity": 21,
+    "left": 21,
+    "full": false,
+    "checkedAt": "2026-12-23T18:40:56+09:00"
+   },
+   "note": "",
+   "posted": "2026-12-23"
+  },
+  {
+   "id": "spta-2027-02-17",
+   "title": "구조 형성 공정 실습",
+   "org": "SPTA",
+   "category": "실습",
+   "start": "2027-02-17",
+   "end": "2027-02-19",
+   "deadline": null,
+   "location": "경기 수원 (광교)",
+   "regionPass": true,
+   "eligibility": "ok",
+   "eligibilityNote": "재학생·구직자 요금이 따로 있음 (학년·졸업예정 제한 문구 없음)",
+   "cost": "재학생·구직자 70만원 · 재직자 130만원",
+   "status": "open",
+   "url": "https://www.sptakorea.com/service-page/구조-형성-공정-실습-2-17-2-19",
+   "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
+   "seats": {
+    "capacity": 21,
+    "left": 21,
+    "full": false,
+    "checkedAt": "2026-12-23T18:40:56+09:00"
+   },
+   "note": "",
+   "posted": "2026-12-23"
+  },
+  {
+   "id": "spta-2027-02-10",
+   "title": "반도체소자제작 및 전기적특성분석(심화)",
+   "org": "SPTA",
+   "category": "실습",
+   "start": "2027-02-10",
+   "end": "2027-02-13",
+   "deadline": null,
+   "location": "경기 수원 (광교)",
+   "regionPass": true,
+   "eligibility": "ok",
+   "eligibilityNote": "재학생·구직자 요금이 따로 있음 (학년·졸업예정 제한 문구 없음)",
+   "cost": "재학생·구직자 90만원 · 재직자 170만원",
+   "status": "open",
+   "url": "https://www.sptakorea.com/service-page/반도체소자제작-및-전기적특성분석-심화-2-10-2-13",
+   "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
+   "seats": {
+    "capacity": 21,
+    "left": 10,
+    "full": false,
+    "checkedAt": "2026-12-23T18:40:56+09:00"
+   },
+   "note": "",
+   "posted": "2026-12-23"
+  },
+  {
+   "id": "spta-2027-02-22",
+   "title": "반도체소자제작 및 전기적특성분석(심화)",
+   "org": "SPTA",
+   "category": "실습",
+   "start": "2027-02-22",
+   "end": "2027-02-25",
+   "deadline": null,
+   "location": "경기 수원 (광교)",
+   "regionPass": true,
+   "eligibility": "ok",
+   "eligibilityNote": "재학생·구직자 요금이 따로 있음 (학년·졸업예정 제한 문구 없음)",
+   "cost": "재학생·구직자 90만원 · 재직자 170만원",
+   "status": "open",
+   "url": "https://www.sptakorea.com/service-page/반도체소자제작-및-전기적특성분석-심화-2-22-2-25",
+   "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
+   "seats": {
+    "capacity": 21,
+    "left": 21,
+    "full": false,
+    "checkedAt": "2026-12-23T18:40:56+09:00"
+   },
+   "note": "",
+   "posted": "2026-12-23"
+  },
+  {
+   "id": "isrc-3020",
+   "title": "2026 K-ISRC 연합교육 (단기강좌) - (서울대) 반도체 제품 및 집적 기술의 이해(중급)",
+   "org": "서울대 ISRC",
+   "category": "이론교육",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "deadline": "2027-01-04",
+   "applyStart": "2026-12-30",
+   "applyEndTime": "12:00",
+   "location": "서울 관악 (서울대 반도체공동연구소)",
+   "regionPass": true,
+   "eligibility": "check",
+   "eligibilityNote": "대상은 ISRC 교육 홈페이지 공지사항에서 확인",
+   "cost": null,
+   "status": "open",
+   "url": "https://isrc.snu.ac.kr/edu/school/event/list",
+   "note": "",
+   "seats": null,
+   "posted": "2026-12-23"
   }
  ],
  "sources": [
   {
    "name": "SPTA",
    "url": "https://www.sptakorea.com/spta-book",
-   "state": "ok",
-   "note": "자동 수집 (12/23 09:33) · 8건 확인 · 새 공고 0건 · 변경 8건"
+   "state": "check",
+   "note": "자동 수집 실패 (12/23 18:40): RuntimeError"
   },
   {
    "name": "한국반도체교육원",
    "url": "https://ksti.co.kr/reqclass",
    "state": "ok",
-   "note": "자동 수집 (12/23 09:33) · 4건 확인 · 새 공고 4건 · 변경 0건"
+   "note": "자동 수집 (12/23 18:40) · 4건 확인 · 새 공고 4건 · 변경 0건"
   },
   {
    "name": "KPCA 교육·세미나",
    "url": "https://www.kpca.or.kr/seminar/cont1",
    "state": "check",
-   "note": "자동 수집 실패 (12/23 09:33): ConnectTimeout"
+   "note": "자동 수집 실패 (12/23 18:40): ConnectTimeout"
   },
   {
    "name": "서울대 ISRC",
    "url": "https://isrc.snu.ac.kr/edu/school/event/list",
    "state": "ok",
-   "note": "자동 수집 (12/23 09:33) · 6건 확인 · 새 공고 0건 · 변경 0건"
+   "note": "자동 수집 (12/23 18:40) · 7건 확인 · 새 공고 1건 · 변경 0건"
   },
   {
    "name": "한국반도체아카데미 오프라인 교육",
