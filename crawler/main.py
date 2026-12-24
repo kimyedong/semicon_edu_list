@@ -140,6 +140,12 @@ def run(dry: bool = False, only: list[str] | None = None) -> int:
             seats_ok = False
             if key == "spta":
                 result, seats_ok = result
+                if not result and sources.SPTA_NOTICE:
+                    # 예약 공백기: 기존 일정은 그대로 두고 안내만 남긴다
+                    set_source(data, name, "ok", f"자동 수집 ({hhmm}) · {sources.SPTA_NOTICE}")
+                    ok_count += 1
+                    print(f"[{key}] {sources.SPTA_NOTICE}")
+                    continue
                 if not result:
                     raise RuntimeError("예약 목록을 읽지 못함 (페이지 구조 변경 가능성)")
             added, updated = merge(programs, result, stamp, today)

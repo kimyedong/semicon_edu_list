@@ -78,8 +78,13 @@ def _spta_render() -> tuple[str, str]:
     return "\n".join(texts), html
 
 
+SPTA_NOTICE = ""  # '예약 가능한 서비스가 없습니다' 같은 사이트 안내 (예약 공백기)
+
+
 def collect_spta() -> tuple[list[dict], bool]:
     """(공고 목록, 잔여 인원을 읽었는지)."""
+    global SPTA_NOTICE
+    SPTA_NOTICE = ""
     today = today_kst()
     seats_ok = True
     try:
@@ -97,6 +102,11 @@ def collect_spta() -> tuple[list[dict], bool]:
         lines = list(dict.fromkeys(re.sub(r"\s+", " ", k) for k in re.findall(r'"name":"([^"]+\(\d{1,2}\.\d{1,2}[^"]*\))"', html)))
         lines += [l.strip() for l in text.splitlines() if l.strip()]
 
+    flat = re.sub(r"\s+", " ", text)
+    if not any(_SPTA_TITLE.match(l) for l in lines) and "예약 가능한 서비스가 없습니다" in flat:
+        m = re.search(r"예약\s*개시\s*일시\s*:?\s*([^■]+?)(?:현재|$)", flat)
+        SPTA_NOTICE = "현재 예약 가능한 일정 없음" + (f" · 다음 예약 개시 {m.group(1).strip()}" if m else "")
+        return [], False
     if not any(_SPTA_TITLE.match(l) for l in lines):
         print("[spta 진단] 화면 글자 앞부분:", re.sub(r"\s+", " ", text)[:1500])
         print("[spta 진단] html 길이", len(html), "ld+json", html.count("application/ld+json"), "service-page", html.count("service-page"))
