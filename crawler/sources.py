@@ -97,6 +97,10 @@ def collect_spta() -> tuple[list[dict], bool]:
         lines = list(dict.fromkeys(re.sub(r"\s+", " ", k) for k in re.findall(r'"name":"([^"]+\(\d{1,2}\.\d{1,2}[^"]*\))"', html)))
         lines += [l.strip() for l in text.splitlines() if l.strip()]
 
+    if not any(_SPTA_TITLE.match(l) for l in lines):
+        print("[spta 진단] 화면 글자 앞부분:", re.sub(r"\s+", " ", text)[:1500])
+        print("[spta 진단] html 길이", len(html), "ld+json", html.count("application/ld+json"), "service-page", html.count("service-page"))
+
     out, seen = [], set()
     for i, line in enumerate(lines):
         m = _SPTA_TITLE.match(line)
