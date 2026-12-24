@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T18:40:56+09:00",
+  "updated": "2026-12-24T09:37:19+09:00",
   "schedule": "SPTA 잔여 인원은 9~23시 15분마다, 전체 공고는 매일 오전 9시·오후 6시에 확인",
   "seatsCheckedAt": "2026-12-23T09:33:06+09:00"
  },
@@ -671,28 +671,6 @@
    "posted": "2026-12-08"
   },
   {
-   "id": "ksti-385",
-   "title": "SK하이닉스 사내 대학과 함께하는 반도체 기술의 미래와 혁신 로드맵",
-   "org": "한국반도체교육원",
-   "category": "이론교육",
-   "start": "2026-08-25",
-   "end": "2026-08-25",
-   "deadline": "2026-08-24",
-   "applyStart": "2026-06-23",
-   "applyEndTime": "12:00",
-   "location": "강원 원주 (한국반도체교육원 강의실(208호))",
-   "regionPass": true,
-   "eligibility": "ok",
-   "eligibilityNote": "3학년 대상 지원 가능 (사용자 확인)",
-   "cost": "무료",
-   "status": "closed",
-   "url": "https://ksti.co.kr/bbs/board.php?bo_table=reqclass&mode=view&rm_ix=385",
-   "capacityNote": "정원 20명",
-   "note": "",
-   "seats": null,
-   "posted": "2026-12-08"
-  },
-  {
    "id": "isrc-2752",
    "title": "제2회 양자 반도체 기본공정교육 모집안내 학생 및 재직자(이론+실습)",
    "org": "서울대 ISRC",
@@ -901,7 +879,7 @@
     "capacity": 21,
     "left": 21,
     "full": false,
-    "checkedAt": "2026-12-23T18:40:56+09:00"
+    "checkedAt": "2026-12-24T09:37:19+09:00"
    },
    "note": "",
    "posted": "2026-12-23"
@@ -926,7 +904,7 @@
     "capacity": 21,
     "left": 21,
     "full": false,
-    "checkedAt": "2026-12-23T18:40:56+09:00"
+    "checkedAt": "2026-12-24T09:37:19+09:00"
    },
    "note": "",
    "posted": "2026-12-23"
@@ -951,7 +929,7 @@
     "capacity": 21,
     "left": 21,
     "full": false,
-    "checkedAt": "2026-12-23T18:40:56+09:00"
+    "checkedAt": "2026-12-24T09:37:19+09:00"
    },
    "note": "",
    "posted": "2026-12-23"
@@ -976,7 +954,7 @@
     "capacity": 21,
     "left": 21,
     "full": false,
-    "checkedAt": "2026-12-23T18:40:56+09:00"
+    "checkedAt": "2026-12-24T09:37:19+09:00"
    },
    "note": "",
    "posted": "2026-12-23"
@@ -1001,7 +979,7 @@
     "capacity": 21,
     "left": 21,
     "full": false,
-    "checkedAt": "2026-12-23T18:40:56+09:00"
+    "checkedAt": "2026-12-24T09:37:19+09:00"
    },
    "note": "",
    "posted": "2026-12-23"
@@ -1026,7 +1004,7 @@
     "capacity": 21,
     "left": 10,
     "full": false,
-    "checkedAt": "2026-12-23T18:40:56+09:00"
+    "checkedAt": "2026-12-24T09:37:19+09:00"
    },
    "note": "",
    "posted": "2026-12-23"
@@ -1051,7 +1029,7 @@
     "capacity": 21,
     "left": 21,
     "full": false,
-    "checkedAt": "2026-12-23T18:40:56+09:00"
+    "checkedAt": "2026-12-24T09:37:19+09:00"
    },
    "note": "",
    "posted": "2026-12-23"
@@ -1083,25 +1061,25 @@
    "name": "SPTA",
    "url": "https://www.sptakorea.com/spta-book",
    "state": "check",
-   "note": "자동 수집 실패 (12/23 18:40): RuntimeError"
+   "note": "자동 수집 실패 (12/24 09:37): RuntimeError"
   },
   {
    "name": "한국반도체교육원",
    "url": "https://ksti.co.kr/reqclass",
    "state": "ok",
-   "note": "자동 수집 (12/23 18:40) · 4건 확인 · 새 공고 4건 · 변경 0건"
+   "note": "자동 수집 (12/24 09:37) · 4건 확인 · 새 공고 4건 · 변경 0건"
   },
   {
    "name": "KPCA 교육·세미나",
    "url": "https://www.kpca.or.kr/seminar/cont1",
-   "state": "check",
-   "note": "자동 수집 실패 (12/23 18:40): ConnectTimeout"
+   "state": "ok",
+   "note": "자동 수집 (12/24 09:37) · 6건 확인 · 새 공고 4건 · 변경 0건"
   },
   {
    "name": "서울대 ISRC",
    "url": "https://isrc.snu.ac.kr/edu/school/event/list",
    "state": "ok",
-   "note": "자동 수집 (12/23 18:40) · 7건 확인 · 새 공고 1건 · 변경 0건"
+   "note": "자동 수집 (12/24 09:37) · 7건 확인 · 새 공고 0건 · 변경 0건"
   },
   {
    "name": "한국반도체아카데미 오프라인 교육",
