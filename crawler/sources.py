@@ -43,26 +43,39 @@ def _spta_urls(html: str) -> dict[str, str]:
 
 
 def _spta_render() -> tuple[str, str]:
-    """자바스크립트로 그려지는 잔여 인원까지 보이도록 실제 브라우저(Playwright)로 연다."""
+    """자바스크립트로 그려지는 잔여 인원까지 보이도록 실제 브라우저(Playwright)로 연다.
+    월별 탭(12월, 1월, 2월 …)이 있으면 탭마다 눌러 모든 달의 일정을 모은다."""
     from playwright.sync_api import sync_playwright
 
     from common import USER_AGENT, allowed, Blocked
     if not allowed(SPTA_URL):
         raise Blocked(SPTA_URL)
+    seat_js = "() => /예약 가능 인원|예약 마감/.test(document.body.innerText)"
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page(user_agent=USER_AGENT, locale="ko-KR")
         page.goto(SPTA_URL, wait_until="domcontentloaded", timeout=60000)
         try:
-            page.wait_for_function(
-                "() => /예약 가능 인원|예약 마감/.test(document.body.innerText)", timeout=45000)
+            page.wait_for_function(seat_js, timeout=45000)
         except Exception:
             pass
         page.wait_for_timeout(2000)
-        text = page.evaluate("() => document.body.innerText")
+        texts = [page.evaluate("() => document.body.innerText")]
+        tabs = page.get_by_text(re.compile(r"^\s*\d{1,2}\s*월\s*$"))
+        for i in range(min(tabs.count(), 6)):
+            try:
+                tabs.nth(i).click(timeout=5000)
+                try:
+                    page.wait_for_function(seat_js, timeout=15000)
+                except Exception:
+                    pass
+                page.wait_for_timeout(2000)
+                texts.append(page.evaluate("() => document.body.innerText"))
+            except Exception:
+                continue
         html = page.content()
         browser.close()
-    return text, html
+    return "\n".join(texts), html
 
 
 def collect_spta() -> tuple[list[dict], bool]:
@@ -78,10 +91,11 @@ def collect_spta() -> tuple[list[dict], bool]:
     urls = _spta_urls(html)
 
     lines = [l.strip() for l in text.splitlines() if l.strip()]
-    if not lines:  # 브라우저가 실패하면 페이지 원본의 강좌 목록(ld+json)만 쓴다
+    if not any(_SPTA_TITLE.match(l) for l in lines):
+        # 화면에서 일정을 못 읽으면 페이지 원본의 강좌 목록(ld+json)만 쓴다 (잔여 인원은 이전 값 유지)
         seats_ok = False
-        lines = list(dict.fromkeys(re.sub(r"\s+", " ", k) for k in [
-            item for item in re.findall(r'"name":"([^"]+\(\d{1,2}\.\d{1,2}[^"]*\))"', html)]))
+        lines = list(dict.fromkeys(re.sub(r"\s+", " ", k) for k in re.findall(r'"name":"([^"]+\(\d{1,2}\.\d{1,2}[^"]*\))"', html)))
+        lines += [l.strip() for l in text.splitlines() if l.strip()]
 
     out, seen = [], set()
     for i, line in enumerate(lines):

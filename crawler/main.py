@@ -167,6 +167,7 @@ def run(dry: bool = False, only: list[str] | None = None) -> int:
         except Exception as e:  # 한 기관이 실패해도 나머지는 계속
             set_source(data, name, "check", f"자동 수집 실패 ({hhmm}): {type(e).__name__}")
             print(f"[{key}] 실패: {e}")
+            print(f"::warning title={name} 수집 실패::{type(e).__name__}: {e}")
             traceback.print_exc()
 
     data["programs"] = close_and_prune(programs, today)
@@ -187,7 +188,8 @@ def run(dry: bool = False, only: list[str] | None = None) -> int:
     else:
         DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print(f"저장: {DATA} (공고 {len(data['programs'])}건)")
-    return 0 if ok_count else 1
+    # 일부 기관만 실패하면 경고만 남기고 정상 종료(실패 메일이 가지 않게). 전체 실행에서 모두 실패했을 때만 실패로 처리.
+    return 0 if ok_count or only else 1
 
 
 if __name__ == "__main__":
