@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T18:41:28+09:00",
+  "updated": "2026-12-25T09:35:30+09:00",
   "schedule": "SPTA 잔여 인원은 9~23시 15분마다, 전체 공고는 매일 오전 9시·오후 6시에 확인",
   "seatsCheckedAt": "2026-12-23T09:33:06+09:00"
  },
@@ -400,9 +400,9 @@
    "eligibility": "ok",
    "eligibilityNote": "3학년 2학기·4학년·졸업생·대학원생 신청 가능 · 4학년·졸업생 우선 선발 · 중·상급(반도체 물리 기초 권장)",
    "cost": null,
-   "status": "open",
+   "status": "closed",
    "url": "https://infra.ksia.or.kr/user/Wo/WoUser0101.do?SCH_PRM_GB=002",
-   "note": "선착순 · 모집 20명(신청 최대 30명) · 중식 제공, 숙박 미제공 · 선발 공지 12/25",
+   "note": "모집 마감일(12/24) 경과로 종료 처리",
    "seats": null,
    "short": "포항공대 MOSCAP",
    "posted": "2026-12-08"
@@ -621,50 +621,6 @@
    "cost": "무료",
    "status": "closed",
    "url": "https://ksti.co.kr/bbs/board.php?bo_table=reqclass&mode=view&rm_ix=393",
-   "capacityNote": "정원 20명",
-   "note": "",
-   "seats": null,
-   "posted": "2026-12-08"
-  },
-  {
-   "id": "ksti-387",
-   "title": "[초급] FE-SEM을 활용한 반도체 소재 표면분석",
-   "org": "한국반도체교육원",
-   "category": "이론교육",
-   "start": "2026-08-26",
-   "end": "2026-08-26",
-   "deadline": "2026-08-25",
-   "applyStart": "2026-06-23",
-   "applyEndTime": "12:00",
-   "location": "강원 원주 (한국반도체교육원 강의실(214호))",
-   "regionPass": true,
-   "eligibility": "ok",
-   "eligibilityNote": "3학년 대상 지원 가능 (사용자 확인)",
-   "cost": "무료",
-   "status": "closed",
-   "url": "https://ksti.co.kr/bbs/board.php?bo_table=reqclass&mode=view&rm_ix=387",
-   "capacityNote": "정원 8명",
-   "note": "",
-   "seats": null,
-   "posted": "2026-12-08"
-  },
-  {
-   "id": "ksti-386",
-   "title": "SK하이닉스 사내 대학과 함께하는 반도체 수율의 이해",
-   "org": "한국반도체교육원",
-   "category": "이론교육",
-   "start": "2026-08-26",
-   "end": "2026-08-26",
-   "deadline": "2026-08-25",
-   "applyStart": "2026-06-23",
-   "applyEndTime": "12:00",
-   "location": "강원 원주 (한국반도체교육원 강의실(207호))",
-   "regionPass": true,
-   "eligibility": "ok",
-   "eligibilityNote": "3학년 대상 지원 가능 (사용자 확인)",
-   "cost": "무료",
-   "status": "closed",
-   "url": "https://ksti.co.kr/bbs/board.php?bo_table=reqclass&mode=view&rm_ix=386",
    "capacityNote": "정원 20명",
    "note": "",
    "seats": null,
@@ -1061,25 +1017,25 @@
    "name": "SPTA",
    "url": "https://www.sptakorea.com/spta-book",
    "state": "ok",
-   "note": "자동 수집 (12/24 18:41) · 현재 예약 가능한 일정 없음 · 다음 예약 개시 12월 28일(월) 오전 9시"
+   "note": "자동 수집 (12/25 09:35) · 현재 예약 가능한 일정 없음 · 다음 예약 개시 12월 28일(월) 오전 9시"
   },
   {
    "name": "한국반도체교육원",
    "url": "https://ksti.co.kr/reqclass",
    "state": "ok",
-   "note": "자동 수집 (12/24 18:41) · 5건 확인 · 새 공고 5건 · 변경 0건"
+   "note": "자동 수집 (12/25 09:35) · 5건 확인 · 새 공고 5건 · 변경 0건"
   },
   {
    "name": "KPCA 교육·세미나",
    "url": "https://www.kpca.or.kr/seminar/cont1",
    "state": "check",
-   "note": "자동 수집 실패 (12/24 18:41): ConnectTimeout"
+   "note": "자동 수집 실패 (12/25 09:35): ConnectTimeout"
   },
   {
    "name": "서울대 ISRC",
    "url": "https://isrc.snu.ac.kr/edu/school/event/list",
    "state": "ok",
-   "note": "자동 수집 (12/24 18:41) · 7건 확인 · 새 공고 0건 · 변경 0건"
+   "note": "자동 수집 (12/25 09:35) · 7건 확인 · 새 공고 0건 · 변경 0건"
   },
   {
    "name": "한국반도체아카데미 오프라인 교육",
