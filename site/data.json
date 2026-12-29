@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-29T17:10:04+09:00",
+  "updated": "2026-12-29T18:43:35+09:00",
   "schedule": "SPTA 잔여 인원은 9~23시 15분마다, 전체 공고는 매일 오전 9시·오후 6시에 확인",
   "seatsCheckedAt": "2026-12-29T17:10:04+09:00"
  },
@@ -766,7 +766,7 @@
    "eligibility": "check",
    "eligibilityNote": "대상은 ISRC 교육 홈페이지 공지사항에서 확인",
    "cost": null,
-   "status": "open",
+   "status": "closed",
    "url": "https://isrc.snu.ac.kr/edu/school/event/list",
    "note": "",
    "seats": null,
@@ -988,6 +988,27 @@
    "note": "",
    "seats": null,
    "posted": "2026-12-23"
+  },
+  {
+   "id": "isrc-3087",
+   "title": "2026 K-ISRC연합교육 (단기강좌) - (전남대) 반도체 패키징 이론 및 실습 교육(1월)",
+   "org": "서울대 ISRC",
+   "category": "실습",
+   "start": "2027-01-26",
+   "end": "2027-01-28",
+   "deadline": "2027-01-14",
+   "applyStart": "2026-12-31",
+   "applyEndTime": "23:59",
+   "location": "전남 광주 (전남대학교)",
+   "regionPass": false,
+   "eligibility": "check",
+   "eligibilityNote": "대상은 ISRC 교육 홈페이지 공지사항에서 확인",
+   "cost": null,
+   "status": "open",
+   "url": "https://isrc.snu.ac.kr/edu/school/event/list",
+   "note": "",
+   "seats": null,
+   "posted": "2026-12-29"
   }
  ],
  "sources": [
@@ -995,25 +1016,25 @@
    "name": "SPTA",
    "url": "https://www.sptakorea.com/spta-book",
    "state": "ok",
-   "note": "자동 수집 (12/29 17:10) · 13건 확인 · 새 공고 0건 · 변경 13건"
+   "note": "자동 수집 (12/29 18:43) · 13건 확인 · 새 공고 0건 · 변경 0건 · 잔여 인원은 읽지 못해 이전 값 유지"
   },
   {
    "name": "한국반도체교육원",
    "url": "https://ksti.co.kr/reqclass",
    "state": "ok",
-   "note": "자동 수집 (12/29 10:02) · 8건 확인 · 새 공고 8건 · 변경 0건"
+   "note": "자동 수집 (12/29 18:43) · 8건 확인 · 새 공고 8건 · 변경 0건"
   },
   {
    "name": "KPCA 교육·세미나",
    "url": "https://www.kpca.or.kr/seminar/cont1",
-   "state": "check",
-   "note": "자동 수집 실패 (12/29 10:02): ConnectTimeout"
+   "state": "ok",
+   "note": "자동 수집 (12/29 18:43) · 6건 확인 · 새 공고 4건 · 변경 0건"
   },
   {
    "name": "서울대 ISRC",
    "url": "https://isrc.snu.ac.kr/edu/school/event/list",
    "state": "ok",
-   "note": "자동 수집 (12/29 10:02) · 7건 확인 · 새 공고 0건 · 변경 0건"
+   "note": "자동 수집 (12/29 18:43) · 8건 확인 · 새 공고 1건 · 변경 1건"
   },
   {
    "name": "한국반도체아카데미 오프라인 교육",
