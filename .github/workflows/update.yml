@@ -52,14 +52,14 @@ jobs:
       # 공고·인원이 바뀌었을 때만 저장소에 기록. 확인 시각만 바뀐 경우는 배포만 한다.
       - name: 바뀐 데이터 저장
         if: steps.crawl.outputs.changed == 'true'
+        continue-on-error: ${{ github.event_name == 'schedule' }}
         run: |
           if ! git diff --quiet site/data.json; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add site/data.json
             git commit -m "공고 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
-            git pull --rebase -q || true
-            git push
+            for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 10; done
           fi
 
       # 확인 시각이 사이트에 보이도록 매번 배포
