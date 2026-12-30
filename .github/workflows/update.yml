@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -67,5 +67,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+      # GitHub 쪽 일시 오류로 배포가 실패하면 30초 뒤 한 번 더 시도.
+      # 예약 실행에서는 그래도 실패해도 다음 실행이 다시 배포하므로 실패 메일을 보내지 않는다.
       - id: deploy
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - if: steps.deploy.outcome == 'failure'
+        id: deploy_retry
+        uses: actions/deploy-pages@v4
+        continue-on-error: ${{ github.event_name == 'schedule' }}
