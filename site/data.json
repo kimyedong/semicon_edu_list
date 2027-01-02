@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated": "2027-01-01T18:42:03+09:00",
+  "updated": "2027-01-02T09:34:13+09:00",
   "schedule": "SPTA 잔여 인원은 9~23시 15분마다, 전체 공고는 매일 오전 9시·오후 6시에 확인",
-  "seatsCheckedAt": "2027-01-01T18:42:03+09:00"
+  "seatsCheckedAt": "2027-01-02T09:34:13+09:00"
  },
  "criteria": {
   "region": "서울 · 경기 · 인천",
@@ -237,7 +237,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2027-01-01T18:42:03+09:00"
+    "checkedAt": "2027-01-02T09:34:13+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-12-01"
@@ -262,7 +262,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2027-01-01T18:42:03+09:00"
+    "checkedAt": "2027-01-02T09:34:13+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-12-01"
@@ -287,7 +287,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2027-01-01T18:42:03+09:00"
+    "checkedAt": "2027-01-02T09:34:13+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-12-01"
@@ -312,7 +312,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2027-01-01T18:42:03+09:00"
+    "checkedAt": "2027-01-02T09:34:13+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-12-01"
@@ -337,7 +337,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2027-01-01T18:42:03+09:00"
+    "checkedAt": "2027-01-02T09:34:13+09:00"
    },
    "applyText": "선착순 예약 · 마감일 미표기 (정원이 차면 마감)",
    "posted": "2026-12-01"
@@ -583,28 +583,6 @@
    "posted": "2026-12-08"
   },
   {
-   "id": "ksti-394",
-   "title": "SK하이닉스 사내대학과 함께하는 Photo 공정의 이해 [초급]",
-   "org": "한국반도체교육원",
-   "category": "이론교육",
-   "start": "2026-09-03",
-   "end": "2026-09-03",
-   "deadline": "2026-09-03",
-   "applyStart": "2026-08-14",
-   "applyEndTime": "12:00",
-   "location": "강원 원주 (한국반도체교육원 강의실(208호))",
-   "regionPass": true,
-   "eligibility": "ok",
-   "eligibilityNote": "3학년 대상 지원 가능 (사용자 확인)",
-   "cost": "무료",
-   "status": "closed",
-   "url": "https://ksti.co.kr/bbs/board.php?bo_table=reqclass&mode=view&rm_ix=394",
-   "capacityNote": "정원 20명",
-   "note": "",
-   "seats": null,
-   "posted": "2026-12-08"
-  },
-  {
    "id": "isrc-2752",
    "title": "제2회 양자 반도체 기본공정교육 모집안내 학생 및 재직자(이론+실습)",
    "org": "서울대 ISRC",
@@ -813,7 +791,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2027-01-01T18:42:03+09:00"
+    "checkedAt": "2027-01-02T09:34:13+09:00"
    },
    "note": "인원 마감이어도 공석이 생기면 온라인 예약 가능(사이트 안내)",
    "posted": "2026-12-23"
@@ -838,7 +816,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2027-01-01T18:42:03+09:00"
+    "checkedAt": "2027-01-02T09:34:13+09:00"
    },
    "note": "인원 마감이어도 공석이 생기면 온라인 예약 가능(사이트 안내)",
    "posted": "2026-12-23"
@@ -863,7 +841,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2027-01-01T18:42:03+09:00"
+    "checkedAt": "2027-01-02T09:34:13+09:00"
    },
    "note": "인원 마감이어도 공석이 생기면 온라인 예약 가능(사이트 안내)",
    "posted": "2026-12-23"
@@ -888,7 +866,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2027-01-01T18:42:03+09:00"
+    "checkedAt": "2027-01-02T09:34:13+09:00"
    },
    "note": "인원 마감이어도 공석이 생기면 온라인 예약 가능(사이트 안내)",
    "posted": "2026-12-23"
@@ -913,7 +891,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2027-01-01T18:42:03+09:00"
+    "checkedAt": "2027-01-02T09:34:13+09:00"
    },
    "note": "인원 마감이어도 공석이 생기면 온라인 예약 가능(사이트 안내)",
    "posted": "2026-12-23"
@@ -938,7 +916,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2027-01-01T18:42:03+09:00"
+    "checkedAt": "2027-01-02T09:34:13+09:00"
    },
    "note": "인원 마감이어도 공석이 생기면 온라인 예약 가능(사이트 안내)",
    "posted": "2026-12-23"
@@ -963,7 +941,7 @@
     "capacity": 21,
     "left": 0,
     "full": true,
-    "checkedAt": "2027-01-01T18:42:03+09:00"
+    "checkedAt": "2027-01-02T09:34:13+09:00"
    },
    "note": "인원 마감이어도 공석이 생기면 온라인 예약 가능(사이트 안내)",
    "posted": "2026-12-23"
@@ -1016,25 +994,25 @@
    "name": "SPTA",
    "url": "https://www.sptakorea.com/spta-book",
    "state": "ok",
-   "note": "자동 수집 (01/01 18:42) · 12건 확인 · 새 공고 0건 · 변경 12건"
+   "note": "자동 수집 (01/02 09:34) · 12건 확인 · 새 공고 0건 · 변경 12건"
   },
   {
    "name": "한국반도체교육원",
    "url": "https://ksti.co.kr/reqclass",
    "state": "ok",
-   "note": "자동 수집 (01/01 18:42) · 8건 확인 · 새 공고 8건 · 변경 0건"
+   "note": "자동 수집 (01/02 09:34) · 8건 확인 · 새 공고 8건 · 변경 0건"
   },
   {
    "name": "KPCA 교육·세미나",
    "url": "https://www.kpca.or.kr/seminar/cont1",
-   "state": "check",
-   "note": "자동 수집 실패 (01/01 18:42): ConnectTimeout"
+   "state": "ok",
+   "note": "자동 수집 (01/02 09:34) · 6건 확인 · 새 공고 4건 · 변경 0건"
   },
   {
    "name": "서울대 ISRC",
    "url": "https://isrc.snu.ac.kr/edu/school/event/list",
    "state": "ok",
-   "note": "자동 수집 (01/01 18:42) · 7건 확인 · 새 공고 0건 · 변경 0건"
+   "note": "자동 수집 (01/02 09:34) · 7건 확인 · 새 공고 0건 · 변경 0건"
   },
   {
    "name": "한국반도체아카데미 오프라인 교육",
